@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Base de Conhecimento ELO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <button class="menu-btn" onclick="abrirMenu()">☰</button>
+
+        <nav class="menu" id="menu">
+            <a href="tempo.html">Tempo</a>
+            <a href="sobre.html">AIG</a>
+            <a href="sobre.html">Minutrade</a>
+        </nav>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="O que você deseja buscar hoje?">
+            <button id="search-btn">Pesquisar</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <aside class="sidebar">
+            <h3>Tempo</h3>
+            <ul>
+                <li><a href="#" class="category-link" data-category="all">Todos os Artigos</a></li>
+                <li><a href="#" class="category-link" data-category="residencial">Assistência Residencial</a></li>
+                <li><a href="#" class="category-link" data-category="auto">Assistencia Auto</a></li>
+                <li><a href="#" class="category-link" data-category="pet">Assistencia Pet</a></li>
+            </ul>
+        </aside>
+
+        <section class="content">
+            <h2>Artigos Disponíveis</h2>
+            <div id="articles-container">
+                <!-- Os artigos serão renderizados dinamicamente pelo JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Base de Conhecimento ELO. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
